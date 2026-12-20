@@ -18,7 +18,7 @@ jobs:
 
       - name: Extract ZIP
         run: |
-          unzip -o GlassBridge-fixed.zip -d .
+          unzip -o GlassBridge-fixed-v2.zip -d .
           test -f GlassBridge/settings.gradle.kts
 
       - name: Java 17
